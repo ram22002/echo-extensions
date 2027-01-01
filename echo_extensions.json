@@ -1,169 +1,175 @@
-[
-  {
-    "id": "echo_lyrics_applemusic",
-    "type": "lyrics",
-    "name": "Apple Music",
-    "subtitle": "Apple Music lyrics via the iTunes catalog and Apple's TTML.",
-    "iconUrl": "https://music.apple.com/assets/favicon/favicon-180.png",
-    "url": "https://music.apple.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-AppleMusic/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_betterlyrics",
-    "type": "lyrics",
-    "name": "BetterLyrics",
-    "subtitle": "BetterLyrics TTML with word level timing.",
-    "iconUrl": "https://better-lyrics.boidu.dev/icons/icon-512.png",
-    "url": "https://better-lyrics.boidu.dev",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-BetterLyrics/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_musixmatch",
-    "type": "lyrics",
-    "name": "Musixmatch",
-    "subtitle": "Musixmatch lyrics (requires a Musixmatch user token).",
-    "iconUrl": "https://s.mxmcdn.net/mxm-com/static/favicon.png",
-    "url": "https://www.musixmatch.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-Musixmatch/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_youtubemusic",
-    "type": "lyrics",
-    "name": "YouTube Music",
-    "subtitle": "YouTube Music timed lyrics, keyed by YouTube video id.",
-    "iconUrl": "https://music.youtube.com/favicon.ico",
-    "url": "https://music.youtube.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-YouTubeMusic/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_lrclib",
-    "type": "lyrics",
-    "name": "LRCLIB",
-    "subtitle": "Synced and plain lyrics from LRCLIB, the open lyrics database.",
-    "iconUrl": "https://lrclib.net/favicon.ico",
-    "url": "https://lrclib.net",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-LRCLIB/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_qqmusic",
-    "type": "lyrics",
-    "name": "QQ Music",
-    "subtitle": "QQ Music lyrics with QRC word timing.",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=y.qq.com&sz=128",
-    "url": "https://y.qq.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-QQMusic/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_netease",
-    "type": "lyrics",
-    "name": "NetEase Cloud Music",
-    "subtitle": "NetEase Cloud Music lyrics with word level YRC timing and translations.",
-    "iconUrl": "https://music.163.com/favicon.ico",
-    "url": "https://music.163.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-NetEase/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_kugou",
-    "type": "lyrics",
-    "name": "KuGou Music",
-    "subtitle": "KuGou lyrics with KRC word timing and LRC fallback.",
-    "iconUrl": "https://www.kugou.com/favicon.ico",
-    "url": "https://www.kugou.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-KuGou/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_soda",
-    "type": "lyrics",
-    "name": "Soda (Luna)",
-    "subtitle": "Douyin Soda / Luna lyrics.",
-    "iconUrl": "https://www.douyin.com/favicon.ico",
-    "url": "https://www.douyin.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-Soda/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_rmmrevival",
-    "type": "lyrics",
-    "name": "RMM Revival",
-    "subtitle": "RMM Revival lyrics resolved through the public iTunes identifier.",
-    "iconUrl": "https://images.rbxcdn.com/905bd722ee0a6ceda3caacde54c0b081.png",
-    "url": "https://rmmreviv.al",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-RMMRevival/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_petitlyrics",
-    "type": "lyrics",
-    "name": "PetitLyrics",
-    "subtitle": "PetitLyrics lyrics (requires a licensed client application id).",
-    "iconUrl": "https://petitlyrics.com/favicon.ico",
-    "url": "https://petitlyrics.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-PetitLyrics/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_binilyrics",
-    "type": "lyrics",
-    "name": "BiniLyrics",
-    "subtitle": "BiniLyrics / LyricsPlus TTML with syllable timing.",
-    "url": "https://lyricsplus.prjktla.my.id",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-BiniLyrics/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_unison",
-    "type": "lyrics",
-    "name": "Unison",
-    "subtitle": "Unison lyrics, keyed by YouTube video id.",
-    "url": "https://unison.boidu.dev",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-Unison/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_simpmusic",
-    "type": "lyrics",
-    "name": "SimpMusic",
-    "subtitle": "SimpMusic lyrics API (rich sync and LRC).",
-    "iconUrl": "https://simpmusic.org/favicon.ico",
-    "url": "https://simpmusic.org",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-SimpMusic/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_amll",
-    "type": "lyrics",
-    "name": "AMLL",
-    "subtitle": "Apple Music Like Lyrics database (AMLL DB) TTML.",
-    "iconUrl": "https://amll.dev/favicon.ico",
-    "url": "https://amll.dev",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-AMLL/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_lunabeat",
-    "type": "lyrics",
-    "name": "LunaBeat",
-    "subtitle": "LunaBeat TTML hub: a static, revisioned TTML catalogue.",
-    "url": "https://2755337087.github.io",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-LunaBeat/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_lyricify",
-    "type": "lyrics",
-    "name": "Lyricify",
-    "subtitle": "Lyricify lyrics resolved through ISRC.",
-    "iconUrl": "https://lyricify.app/favicon.ico",
-    "url": "https://lyricify.app",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-Lyricify/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_genius",
-    "type": "lyrics",
-    "name": "Genius",
-    "subtitle": "Genius lyrics (plain text, no timestamps).",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=genius.com&sz=128",
-    "url": "https://genius.com",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-Genius/releases/latest"
-  },
-  {
-    "id": "echo_lyrics_lrcred",
-    "type": "lyrics",
-    "name": "lrc.red",
-    "subtitle": "lrc.red TTML lyrics, keyed by ISRC.",
-    "url": "https://lrc.red",
-    "updateUrl": "https://api.github.com/repos/ram22002/Echo-Lyrics-LrcRed/releases/latest"
-  }
-]
+{
+  "schemaVersion": 1,
+  "name": "Echo Lyrics Extensions",
+  "description": "10 working third-party lyrics providers for Echo.",
+  "url": "https://github.com/ram22002/echo-extensions",
+  "extensions": [
+    {
+      "id": "echo_lyrics_betterlyrics",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_betterlyrics",
+      "name": "BetterLyrics",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "BetterLyrics TTML with word level timing.",
+      "runtime": "wasm",
+      "icon": "https://better-lyrics.boidu.dev/icons/icon-512.png",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-BetterLyrics",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-BetterLyrics"
+    },
+    {
+      "id": "echo_lyrics_lrclib",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_lrclib",
+      "name": "LRCLIB",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "Synced and plain lyrics from LRCLIB, the open lyrics database.",
+      "runtime": "wasm",
+      "icon": "https://lrclib.net/favicon.ico",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-LRCLIB",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-LRCLIB"
+    },
+    {
+      "id": "echo_lyrics_netease",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_netease",
+      "name": "NetEase Cloud Music",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "NetEase Cloud Music lyrics with word level YRC timing and translations.",
+      "runtime": "wasm",
+      "icon": "https://music.163.com/favicon.ico",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-NetEase",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-NetEase"
+    },
+    {
+      "id": "echo_lyrics_kugou",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_kugou",
+      "name": "KuGou Music",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "KuGou lyrics with KRC word timing and LRC fallback.",
+      "runtime": "wasm",
+      "icon": "https://www.kugou.com/favicon.ico",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-KuGou",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-KuGou"
+    },
+    {
+      "id": "echo_lyrics_rmmrevival",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_rmmrevival",
+      "name": "RMM Revival",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "RMM Revival lyrics resolved through the public iTunes identifier.",
+      "runtime": "wasm",
+      "icon": "https://images.rbxcdn.com/905bd722ee0a6ceda3caacde54c0b081.png",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-RMMRevival",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-RMMRevival"
+    },
+    {
+      "id": "echo_lyrics_binilyrics",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_binilyrics",
+      "name": "BiniLyrics",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "BiniLyrics / LyricsPlus TTML with syllable timing.",
+      "runtime": "wasm",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-BiniLyrics",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-BiniLyrics"
+    },
+    {
+      "id": "echo_lyrics_amll",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_amll",
+      "name": "AMLL",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "Apple Music Like Lyrics database (AMLL DB) TTML.",
+      "runtime": "wasm",
+      "icon": "https://amll.dev/favicon.ico",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-AMLL",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-AMLL"
+    },
+    {
+      "id": "echo_lyrics_lunabeat",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_lunabeat",
+      "name": "LunaBeat",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "LunaBeat TTML hub: a static, revisioned TTML catalogue.",
+      "runtime": "wasm",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-LunaBeat",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-LunaBeat"
+    },
+    {
+      "id": "echo_lyrics_genius",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_genius",
+      "name": "Genius",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "Genius lyrics (plain text, no timestamps).",
+      "runtime": "wasm",
+      "icon": "https://www.google.com/s2/favicons?domain=genius.com&sz=128",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-Genius",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-Genius"
+    },
+    {
+      "id": "echo_lyrics_lrcred",
+      "packageId": "dev.brahmkshatriya.echo.extension.echo_lyrics_lrcred",
+      "name": "lrc.red",
+      "version": "1.1.0",
+      "versionCode": 1,
+      "description": "lrc.red TTML lyrics, keyed by ISRC.",
+      "runtime": "wasm",
+      "author": "ram22002",
+      "category": "lyrics",
+      "tags": [
+        "lyrics"
+      ],
+      "repoUrl": "https://github.com/ram22002/Echo-Lyrics-LrcRed",
+      "updateUrl": "https://github.com/ram22002/Echo-Lyrics-LrcRed"
+    }
+  ]
+}

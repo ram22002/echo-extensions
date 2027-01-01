@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Validates echo_extensions.json the way Echo reads it.
-
-Checks the shape Echo requires (id, name, updateUrl), rejects duplicate ids and, when a
-token is available, confirms that every updateUrl resolves to a release that actually
-carries an apk asset.
-"""
+"""Validates echo_extensions.json against Echo's EchoExtensionStore schema."""
 
 import json
 import os
@@ -12,8 +7,25 @@ import sys
 import urllib.error
 import urllib.request
 
-REQUIRED = ("id", "name", "updateUrl")
-ALLOWED = {"id", "name", "subtitle", "iconUrl", "updateUrl", "type", "url"}
+REQUIRED = ("id", "name", "version", "updateUrl")
+ALLOWED = {
+    "id",
+    "packageId",
+    "name",
+    "version",
+    "versionCode",
+    "description",
+    "runtime",
+    "icon",
+    "author",
+    "category",
+    "tags",
+    "downloadUrl",
+    "sha256",
+    "repoUrl",
+    "updateUrl",
+    "adultContent",
+}
 
 
 def fail(message):
@@ -24,9 +36,9 @@ def fail(message):
 def load():
     with open("echo_extensions.json", encoding="utf-8") as handle:
         data = json.load(handle)
-    if not isinstance(data, list) or not data:
-        fail("echo_extensions.json must be a non-empty JSON array")
-    return data
+    if not isinstance(data, dict) or not isinstance(data.get("extensions"), list) or not data["extensions"]:
+        fail("echo_extensions.json must be an EchoExtensionStore object with a non-empty 'extensions' array")
+    return data["extensions"]
 
 
 def check_shape(entries):
@@ -45,10 +57,8 @@ def check_shape(entries):
             fail(f"duplicate id {entry['id']!r}")
         seen.add(entry["id"])
         url = entry["updateUrl"]
-        if not url.startswith("https://api.github.com/repos/"):
-            fail(f"{entry['id']}: updateUrl must point at api.github.com/repos/<owner>/<repo>/")
-        if not url.endswith("/releases/latest"):
-            fail(f"{entry['id']}: updateUrl should end with /releases/latest")
+        if not url.startswith("https://github.com/"):
+            fail(f"{entry['id']}: updateUrl must point at https://github.com/<owner>/<repo>")
     print(f"shape ok: {len(entries)} entries")
 
 
@@ -58,7 +68,9 @@ def check_releases(entries, token):
         headers["Authorization"] = f"Bearer {token}"
     broken = []
     for entry in entries:
-        request = urllib.request.Request(entry["updateUrl"], headers=headers)
+        repo_path = entry["updateUrl"].removeprefix("https://github.com/").rstrip("/")
+        api_url = f"https://api.github.com/repos/{repo_path}/releases/latest"
+        request = urllib.request.Request(api_url, headers=headers)
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 release = json.load(response)
@@ -66,8 +78,8 @@ def check_releases(entries, token):
             broken.append(f"{entry['id']}: {error}")
             continue
         assets = [a.get("name", "") for a in release.get("assets", [])]
-        if not any(name.endswith("apk") for name in assets):
-            broken.append(f"{entry['id']}: release {release.get('tag_name')} has no apk asset ({assets})")
+        if not any(name.endswith(".ewasm") for name in assets):
+            broken.append(f"{entry['id']}: release {release.get('tag_name')} has no .ewasm asset ({assets})")
         else:
             print(f"{entry['id']}: {release.get('tag_name')} -> {assets[0]}")
     if broken:
